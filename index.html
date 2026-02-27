@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aprendendo SO na Prática</title>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Aprendendo SO na Prática</h1>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Home Screen -->
+        <section id="home-screen" class="screen active">
+            <div class="intro">
+                <h2>Bem-vindo!</h2>
+                <p>Escolha um tutorial abaixo para começar a aprender Sistemas Operacionais de forma prática.</p>
+            </div>
+            <div id="tutorial-list" class="grid">
+                <!-- Tutorials will be injected here by JS -->
+            </div>
+        </section>
+
+        <!-- Tutorial Screen (Flashcards) -->
+        <section id="tutorial-screen" class="screen hidden">
+            <div class="tutorial-header">
+                <button id="btn-back-home" class="btn-secondary">← Voltar ao início</button>
+                <div class="progress-container">
+                    <div class="progress-bar" id="progress-bar"></div>
+                </div>
+                <span id="card-indicator">Card 1 de 5</span>
+            </div>
+
+            <div class="card-container">
+                <div id="flashcard" class="card">
+                    <h3 id="card-title">Título do Card</h3>
+                    <div id="card-content">Conteúdo do card...</div>
+                    <div id="card-tips" class="tips hidden">
+                        <strong>Dica:</strong> <span id="tip-text">...</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="navigation">
+                <button id="btn-prev" class="btn-nav" disabled>Anterior</button>
+                <button id="btn-next" class="btn-nav">Próximo</button>
+            </div>
+            
+            <button id="btn-restart" class="btn-text">Reiniciar Tutorial</button>
+        </section>
+
+        <!-- Quiz Screen -->
+        <section id="quiz-screen" class="screen hidden">
+            <div class="quiz-header">
+                <h2>Quiz Final</h2>
+                <p>Teste seus conhecimentos!</p>
+            </div>
+
+            <div id="quiz-container">
+                <!-- Questions will be injected here -->
+            </div>
+
+            <div id="quiz-result" class="result-box hidden">
+                <h3>Resultado</h3>
+                <p id="score-text">Você acertou X de Y</p>
+                <div class="result-actions">
+                    <button id="btn-redo-quiz" class="btn-primary">Refazer Quiz</button>
+                    <button id="btn-home-final" class="btn-secondary">Voltar ao início</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Desenvolvido para apoio em Sistemas Operacionais</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="data/tutorials.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
